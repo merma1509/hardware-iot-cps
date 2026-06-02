@@ -106,7 +106,7 @@ int main(void)
     /* Stack buffer for worker thread — separate from main stack */
     static char stack[THREAD_STACKSIZE_DEFAULT];
 
-    puts("Task 08: memory addresses");
+    puts("Task 07: memory addresses");
     puts("Compare: flash (.rodata const), RAM (.data/.bss), stacks (locals)");
 
     /* --- main thread context --- */

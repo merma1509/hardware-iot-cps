@@ -118,7 +118,7 @@ static void *high_handler(void *arg)
 
 int main(void)
 {
-    print_str("Task 09: priority inversion test\n");
+    print_str("Task 08: priority inversion test\n");
     print_str("ENABLE_INHERITANCE=");
 #if ENABLE_INHERITANCE
     print_str("1\n");
